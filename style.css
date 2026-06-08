@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+.heading{
+    background-color: rgba(0, 0, 0, 0.722);
+    font-size: xx-large;
+    font-weight: bolder;
+    font-family: fantasy;
+
+    height: 100px;
+    display: flex;
+    justify-content: center; 
+    align-items: center;   
+    color: aquamarine;
+}  
+
+.sec{
+    display: flex;
+    flex: 2,4,5,;
+    height: 100vh;
+    
+
+}
+
+.sec1{
+    background-color: aqua;
+    width: 60%;
+    flex: 2;
+}
+
+.sec2{
+    background-color: mediumspringgreen;
+    flex-grow: 1;
+    flex: 1;
+}
+
+.image{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 10%;
+    
+}
+
+.sec2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: xx-large;
+    font-weight: bolder;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    padding-top: 3%;
+    color: rgb(250, 255, 181);
+    flex-direction: column;
+
+}
+
+.result{
+    border: 5px;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    
+}
+
+.wr{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10%;
+    color: rgb(255, 127, 182);
+    font-size: xx-large;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bolder;
+}
+
+.s3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: darkslategrey;
+    font-family: Cinzel;
+
+}
+
+.result{
+
+    border: 4px solid rgba(222, 135, 135, 0.71);
+    max-height: max-content;
+    margin-top: 6%;
+    padding: 10%;
+    border-radius: 20%;
+    max-width: fit-content;
+    background-color: rgba(234, 255, 0, 0.9);
+}
+
+.cod1,.cod2{
+    display: flex;
+    font-family: Cinzel;
+}
+
+
+@media (max-width: 600px) {
+
+    .heading {
+        font-size: 1.5rem;
+        height: 70px;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .sec {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .sec1,
+    .sec2 {
+        width: 100%;
+        min-height: 50vh;
+    }
+
+    .image {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .rock,
+    .paper,
+    .scissor {
+        width: 100px;
+        height: 100px;
+    }
+
+    .sec2 {
+        font-size: 1.2rem;
+        padding: 20px;
+    }
+
+    .wr {
+        font-size: 1.5rem;
+        padding-top: 20px;
+        text-align: center;
+    }
+
+    .result {
+        margin-top: 20px;
+        padding: 20px;
+        border-radius: 15px;
+        width: 90%;
+        max-width: 300px;
+    }
+
+    .cod1,
+    .cod2 {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .s3 {
+        text-align: center;
+        padding: 10px;
+    }
+}
+

@@ -3,21 +3,32 @@
 A simple Rock Paper Scissors game built with JavaScript.
 
 ## Features
-- Random computer choice
-- Human input using prompt
-- 5 round game
-- Score tracking
-- Console-based gameplay
+
+* Interactive graphical user interface (GUI)
+* Click on Rock, Paper, or Scissors images to play
+* Random computer choice generation
+* Automatic winner checking after each round
+* Live score tracking dashboard
+* Displays both player and computer scores
+* First player to reach 5 points wins the game
+* Automatic game-over message and winner announcement
+* Improved user experience compared to the console version
 
 ## Technologies Used
-- HTML
-- JavaScript
+
+* HTML
+* CSS
+* JavaScript
 
 ## How to Run
-1. Open `index.html` in browser
-2. Open browser console
-3. Play the game
+
+1. Open `index.html` in a browser.
+2. Click on the Rock, Paper, or Scissors image to make your choice.
+3. The computer will automatically generate its choice.
+4. Scores will be updated on the dashboard.
+5. The first player to reach 5 points wins the game.
 
 ## Project Status
-Currently console-based version.
-GUI version will be added later.
+
+GUI version completed with score tracking and winner detection.
+Future improvements may include animations, sound effects, and restart functionality.
